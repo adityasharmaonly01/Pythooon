@@ -1,0 +1,8 @@
+a= input("Enter number 1st:  ")
+b= input("Enter number 2nd:  ")
+c= float(a)
+d= float(b)
+print("                                                                                ")
+print("The 1st number is ", a)
+print("The 2nd number is ", b)
+print("the sum is", c + d)

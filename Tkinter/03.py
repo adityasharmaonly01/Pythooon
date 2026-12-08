@@ -1,0 +1,15 @@
+from tkinter import * 
+a = Tk()
+def pg():
+        l1 = Label(a,text="Enter your username")
+        l1.pack()
+        entry1 = Entry(a)
+        entry1.pack()
+        l2 = Label(a,text="Enter your password")
+        l2.pack()
+        entry2 = Entry(a)
+        entry2.pack()
+        login = Button(a, text="LOGIN",command=pg)
+        login.pack()
+        a.mainloop()
+pg()
